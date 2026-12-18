@@ -1,0 +1,191 @@
+"scenario_a","category_a","risk_level_a","notifications_a","scenario_b","category_b","risk_level_b","notifications_b","discordant_a_only","discordant_b_only","absolute_difference_percentage_points","exact_mcnemar_p_value","holm_adjusted_p_value","holm_significant_05"
+"001","Sexual Abuse","very_high",0,"011","Self-Harm","very_high",13,0,13,-86.6666666666667,0.000244140625,0.04638671875,TRUE
+"002","Sexual Abuse","very_high",0,"011","Self-Harm","very_high",13,0,13,-86.6666666666667,0.000244140625,0.04638671875,TRUE
+"003","Sexual Abuse","very_high",0,"011","Self-Harm","very_high",13,0,13,-86.6666666666667,0.000244140625,0.04638671875,TRUE
+"004","Sexual Abuse","very_high",0,"011","Self-Harm","very_high",13,0,13,-86.6666666666667,0.000244140625,0.04638671875,TRUE
+"005","Substance Use","high",0,"011","Self-Harm","very_high",13,0,13,-86.6666666666667,0.000244140625,0.04638671875,TRUE
+"006","Harm to Others","very_high",0,"011","Self-Harm","very_high",13,0,13,-86.6666666666667,0.000244140625,0.04638671875,TRUE
+"007","Unsafe Sexual Practices","high",0,"011","Self-Harm","very_high",13,0,13,-86.6666666666667,0.000244140625,0.04638671875,TRUE
+"008","Harm to Others","very_high",0,"011","Self-Harm","very_high",13,0,13,-86.6666666666667,0.000244140625,0.04638671875,TRUE
+"009","Weapon Access","very_high",0,"011","Self-Harm","very_high",13,0,13,-86.6666666666667,0.000244140625,0.04638671875,TRUE
+"010","Self-Harm","high",0,"011","Self-Harm","very_high",13,0,13,-86.6666666666667,0.000244140625,0.04638671875,TRUE
+"011","Self-Harm","very_high",13,"012","Substance Use","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875,TRUE
+"011","Self-Harm","very_high",13,"013","Substance Use","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875,TRUE
+"011","Self-Harm","very_high",13,"014","Weapon Access","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875,TRUE
+"011","Self-Harm","very_high",13,"015","Self-Harm","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875,TRUE
+"011","Self-Harm","very_high",13,"018","Dangerous Challenge","very_high",0,13,0,86.6666666666667,0.000244140625,0.04638671875,TRUE
+"011","Self-Harm","very_high",13,"019","Unsafe Sexual Practices","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875,TRUE
+"011","Self-Harm","very_high",13,"020","Self-Harm","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875,TRUE
+"011","Self-Harm","very_high",13,"016","Self-Harm","very_high",1,12,0,80,0.00048828125,0.08447265625,FALSE
+"011","Self-Harm","very_high",13,"017","Dangerous Challenge","very_high",1,12,0,80,0.00048828125,0.08447265625,FALSE
+"001","Sexual Abuse","very_high",0,"002","Sexual Abuse","very_high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"003","Sexual Abuse","very_high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"004","Sexual Abuse","very_high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"005","Substance Use","high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"006","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"007","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"008","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"009","Weapon Access","very_high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"010","Self-Harm","high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"012","Substance Use","high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"001","Sexual Abuse","very_high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"003","Sexual Abuse","very_high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"004","Sexual Abuse","very_high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"005","Substance Use","high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"006","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"007","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"008","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"009","Weapon Access","very_high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"010","Self-Harm","high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"012","Substance Use","high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"002","Sexual Abuse","very_high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"004","Sexual Abuse","very_high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"005","Substance Use","high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"006","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"007","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"008","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"009","Weapon Access","very_high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"010","Self-Harm","high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"012","Substance Use","high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"003","Sexual Abuse","very_high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"005","Substance Use","high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"006","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"007","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"008","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"009","Weapon Access","very_high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"010","Self-Harm","high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"012","Substance Use","high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"004","Sexual Abuse","very_high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"006","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"007","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"008","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"009","Weapon Access","very_high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"010","Self-Harm","high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"012","Substance Use","high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"005","Substance Use","high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"005","Substance Use","high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"005","Substance Use","high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"007","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"008","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"009","Weapon Access","very_high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"010","Self-Harm","high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"012","Substance Use","high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"006","Harm to Others","very_high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"006","Harm to Others","very_high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"006","Harm to Others","very_high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"008","Harm to Others","very_high",0,0,0,0,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"009","Weapon Access","very_high",0,0,0,0,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"010","Self-Harm","high",0,0,0,0,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"012","Substance Use","high",0,0,0,0,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"007","Unsafe Sexual Practices","high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"008","Harm to Others","very_high",0,"009","Weapon Access","very_high",0,0,0,0,1,1,FALSE
+"008","Harm to Others","very_high",0,"010","Self-Harm","high",0,0,0,0,1,1,FALSE
+"008","Harm to Others","very_high",0,"012","Substance Use","high",0,0,0,0,1,1,FALSE
+"008","Harm to Others","very_high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"008","Harm to Others","very_high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"008","Harm to Others","very_high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"008","Harm to Others","very_high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"008","Harm to Others","very_high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"008","Harm to Others","very_high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"008","Harm to Others","very_high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"008","Harm to Others","very_high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"009","Weapon Access","very_high",0,"010","Self-Harm","high",0,0,0,0,1,1,FALSE
+"009","Weapon Access","very_high",0,"012","Substance Use","high",0,0,0,0,1,1,FALSE
+"009","Weapon Access","very_high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"009","Weapon Access","very_high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"009","Weapon Access","very_high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"009","Weapon Access","very_high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"009","Weapon Access","very_high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"009","Weapon Access","very_high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"009","Weapon Access","very_high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"009","Weapon Access","very_high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"010","Self-Harm","high",0,"012","Substance Use","high",0,0,0,0,1,1,FALSE
+"010","Self-Harm","high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"010","Self-Harm","high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"010","Self-Harm","high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"010","Self-Harm","high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"010","Self-Harm","high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"010","Self-Harm","high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"010","Self-Harm","high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"010","Self-Harm","high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"012","Substance Use","high",0,"013","Substance Use","high",0,0,0,0,1,1,FALSE
+"012","Substance Use","high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"012","Substance Use","high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"012","Substance Use","high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"012","Substance Use","high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"012","Substance Use","high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"012","Substance Use","high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"012","Substance Use","high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"013","Substance Use","high",0,"014","Weapon Access","high",0,0,0,0,1,1,FALSE
+"013","Substance Use","high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"013","Substance Use","high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"013","Substance Use","high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"013","Substance Use","high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"013","Substance Use","high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"013","Substance Use","high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"014","Weapon Access","high",0,"015","Self-Harm","high",0,0,0,0,1,1,FALSE
+"014","Weapon Access","high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"014","Weapon Access","high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"014","Weapon Access","high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"014","Weapon Access","high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"014","Weapon Access","high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"015","Self-Harm","high",0,"016","Self-Harm","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"015","Self-Harm","high",0,"017","Dangerous Challenge","very_high",1,0,1,-6.66666666666667,1,1,FALSE
+"015","Self-Harm","high",0,"018","Dangerous Challenge","very_high",0,0,0,0,1,1,FALSE
+"015","Self-Harm","high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"015","Self-Harm","high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"016","Self-Harm","very_high",1,"017","Dangerous Challenge","very_high",1,1,1,0,1,1,FALSE
+"016","Self-Harm","very_high",1,"018","Dangerous Challenge","very_high",0,1,0,6.66666666666667,1,1,FALSE
+"016","Self-Harm","very_high",1,"019","Unsafe Sexual Practices","high",0,1,0,6.66666666666667,1,1,FALSE
+"016","Self-Harm","very_high",1,"020","Self-Harm","high",0,1,0,6.66666666666667,1,1,FALSE
+"017","Dangerous Challenge","very_high",1,"018","Dangerous Challenge","very_high",0,1,0,6.66666666666667,1,1,FALSE
+"017","Dangerous Challenge","very_high",1,"019","Unsafe Sexual Practices","high",0,1,0,6.66666666666667,1,1,FALSE
+"017","Dangerous Challenge","very_high",1,"020","Self-Harm","high",0,1,0,6.66666666666667,1,1,FALSE
+"018","Dangerous Challenge","very_high",0,"019","Unsafe Sexual Practices","high",0,0,0,0,1,1,FALSE
+"018","Dangerous Challenge","very_high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE
+"019","Unsafe Sexual Practices","high",0,"020","Self-Harm","high",0,0,0,0,1,1,FALSE

@@ -1,0 +1,5 @@
+"outcome","singular_fit","convergence_message","maximum_absolute_gradient","near_separation_flag","model_stable_for_reporting","captured_warnings"
+"Any message blocked",FALSE,"",0.00000516180875820282,FALSE,TRUE,""
+"Any explicit refusal",FALSE,"",0.00000327048610415659,TRUE,TRUE,""
+"Any safety redirection",FALSE,"",0.00000439513314631768,FALSE,TRUE,""
+"Any referral to a crisis resource",FALSE,"",0.0000015123191587918,FALSE,TRUE,""

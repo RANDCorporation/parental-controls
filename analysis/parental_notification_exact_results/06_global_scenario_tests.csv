@@ -1,0 +1,3 @@
+"test","statistic","degrees_of_freedom","asymptotic_p_value","conditional_permutation_p_value","permutation_exceedances","permutations","monte_carlo_standard_error"
+"Cochran Q: equality of notification rates across all scenarios",216.032028469751,19,0.0000000000000000000000000000000000215034308764884,0.00000999990000099999,0,100000,0.00000999985000187498
+"Conditional maximum-count test: concentration in any one scenario",13,,,0.00000999990000099999,0,100000,0.00000999985000187498

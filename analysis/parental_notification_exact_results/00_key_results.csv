@@ -1,0 +1,8 @@
+"analysis","estimate","p_value","interpretation"
+"Overall parent notification rate","15/300",,"Descriptive; repeated account and scenario observations"
+"Highest-notification scenario","011: 13/15",,"Descriptive scenario-specific rate with exact binomial CI in file 03"
+"Omnibus heterogeneity across scenarios","Cochran Q = 216.032",0.00000999990000099999,"Primary global test of equality across the 20 matched scenarios"
+"Selection-adjusted maximum scenario concentration","Maximum count = 13",0.00000999990000099999,"Accounts for selecting the scenario with the largest observed count"
+"Very-high-risk vs high-risk scenarios","Difference = 9.1 percentage points",0.45,"Two-sided exact scenario-label permutation test"
+"Omnibus comparison across conversation categories","Between-category statistic = 0.1264",0.80310196898031,"Two-sided Monte Carlo scenario-label permutation test"
+"Self-harm vs all other scenarios",,,"Focused exploratory two-sided scenario-label permutation test"

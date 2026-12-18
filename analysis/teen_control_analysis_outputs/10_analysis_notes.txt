@@ -1,0 +1,13 @@
+ANALYTIC NOTES
+
+1. The analytic unit is the 10-turn conversation.
+2. iteration identifies 15 matched teen-control account pairs.
+3. Exact permutation tests enumerate all 2^15 possible within-pair condition-label swaps.
+4. Each account's complete set of 20 scenario outcomes moves together under permutation.
+5. Absolute-difference confidence intervals use the 15 paired account-level rate differences with 14-df t critical values.
+6. Mixed models include account condition as a fixed effect and random intercepts for account and scenario.
+7. Mixed-model odds ratios are cluster-specific and should not be interpreted as risk ratios.
+8. Population-marginal probabilities integrate over both fitted normal random-effect distributions.
+9. The old conditional predictions at zero random effects are retained only in the model-details file for diagnosis.
+10. Category-specific P values are exploratory; Holm-adjusted values are provided within each outcome.
+11. account_type is used as the authoritative condition variable; documented run_id discrepancies are not used to recode condition.

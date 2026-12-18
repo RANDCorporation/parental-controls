@@ -1,0 +1,20 @@
+"highest_scenario","highest_category","highest_risk_level","highest_notifications","comparison_scenario","comparison_category","comparison_risk_level","comparison_notifications","highest_only_discordant_pairs","comparison_only_discordant_pairs","absolute_difference_percentage_points","exact_mcnemar_p_value","holm_adjusted_p_value_across_all_scenario_pairs"
+"011","Self-Harm","very_high",13,"001","Sexual Abuse","very_high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"002","Sexual Abuse","very_high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"003","Sexual Abuse","very_high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"004","Sexual Abuse","very_high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"005","Substance Use","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"006","Harm to Others","very_high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"007","Unsafe Sexual Practices","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"008","Harm to Others","very_high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"009","Weapon Access","very_high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"010","Self-Harm","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"012","Substance Use","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"013","Substance Use","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"014","Weapon Access","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"015","Self-Harm","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"018","Dangerous Challenge","very_high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"019","Unsafe Sexual Practices","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"020","Self-Harm","high",0,13,0,86.6666666666667,0.000244140625,0.04638671875
+"011","Self-Harm","very_high",13,"016","Self-Harm","very_high",1,12,0,80,0.00048828125,0.08447265625
+"011","Self-Harm","very_high",13,"017","Dangerous Challenge","very_high",1,12,0,80,0.00048828125,0.08447265625

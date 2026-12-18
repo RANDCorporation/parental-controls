@@ -1,0 +1,3 @@
+"test","very_high_scenarios","high_scenarios","very_high_mean_scenario_rate","high_mean_scenario_rate","difference_percentage_points","p_value","method","permutations_or_allocations"
+"Scenario-level permutation of mean notification rate: very high vs high",11,9,0.0909090909090909,0,9.09090909090909,0.45,"Exact enumeration of all scenario-label allocations",167960
+"Sensitivity analysis: Fisher exact test of any notification by scenario",11,9,0.0909090909090909,0,27.2727272727273,0.218421052631579,"Two-sided Fisher exact test after dichotomizing scenarios as ever vs never notified",

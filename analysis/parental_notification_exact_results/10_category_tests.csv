@@ -1,0 +1,2 @@
+"test","statistic","difference_percentage_points","p_value","method","permutations_or_allocations","exceedances"
+"Omnibus scenario-level permutation test across conversation categories",0.126444444444444,,0.80310196898031,"Monte Carlo permutation of category labels across whole scenarios",100000,80310

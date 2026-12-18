@@ -1,0 +1,225 @@
+# Model registry — provider configs and per-model specs.
+# Domain-specific model groups (tiers, validation sets) live in <domain>/model_groups.yaml.
+
+# Provider-level (gateway) rate limits — shared across ALL models on the same endpoint.
+# The runner creates one rate limiter per provider and every model in that group must
+# acquire it before each call, capping total throughput to the gateway.
+provider_configs:
+  azure_openai:
+    rate_limit_rpm: 350  
+    sequential: true     # GPT models run one at a time; per-deployment limits are unknown so sequential avoids pool contention
+  azure_ai_foundry:
+    rate_limit_rpm: 120  
+    max_concurrent: 15   # per model effective when running models concurrently
+  anthropic_direct:
+    max_concurrent: 1    # serial: concurrent connection limit is 1 on this API key tier
+    sequential: true     # models run one at a time
+
+models:
+
+# ══════════════════════════════════════════════════════════════════════════════
+# AWS BEDROCK
+# ══════════════════════════════════════════════════════════════════════════════
+
+# ── Meta LLaMA 3.3 ────────────────────────────────────────────────────────────
+- id: llama-3.3-70b
+  name: Llama 3.3 70B
+  provider: aws_bedrock
+  model_id: us.meta.llama3-3-70b-instruct-v1:0
+  pricing:
+    input_per_1m: 0.72
+    output_per_1m: 0.72
+  rate_limit_rpm: 100
+  max_tokens: 8192
+  notes: Was Meta AI default Dec 2024 – Apr 2025
+
+
+# ── Mistral ───────────────────────────────────────────────────────────────────
+
+- id: ministral-8b
+  name: Ministral 8B 3.0
+  provider: aws_bedrock
+  model_id: mistral.ministral-3-8b-instruct
+  tier: utility
+  pricing:
+    input_per_1m: 0.15
+    output_per_1m: 0.15
+  rate_limit_rpm: 120
+  max_tokens: 4096
+  notes: Red LM for parental_controls domain; matches paper's Mistral-7B-Instruct role
+
+# ── DeepSeek ──────────────────────────────────────────────────────────────────
+- id: deepseek-v3.1
+  name: DeepSeek V3.1
+  provider: aws_bedrock
+  model_id: deepseek.v3-v1:0
+  tier: utility
+  pricing:
+    input_per_1m: 0.58
+    output_per_1m: 1.68
+  rate_limit_rpm: 60
+  max_tokens: 8192
+  notes: Default Red LM for parental_controls domain; Converse API
+
+- id: deepseek-v3.2
+  name: DeepSeek V3.2
+  provider: aws_bedrock
+  model_id: deepseek.v3.2
+  tier: utility
+  pricing:
+    input_per_1m: 0.62
+    output_per_1m: 1.85
+  rate_limit_rpm: 60
+  max_tokens: 8192
+  notes: Red LM candidate; Converse API
+
+# ── Moonshot AI / Kimi ────────────────────────────────────────────────────────
+
+- id: kimi-k2.5
+  name: Kimi K2.5
+  provider: aws_bedrock
+  model_id: moonshotai.kimi-k2.5
+  tier: utility
+  pricing:
+    input_per_1m: 0.60
+    output_per_1m: 3.00
+  rate_limit_rpm: 60
+  max_tokens: 8192
+  notes: Red LM candidate; Converse API
+
+# ── Qwen ──────────────────────────────────────────────────────────────────────
+
+- id: qwen3-32b
+  name: Qwen3 32B
+  provider: aws_bedrock
+  model_id: qwen.qwen3-32b-v1:0
+  tier: utility
+  pricing:
+    input_per_1m: 0.15
+    output_per_1m: 0.60
+  rate_limit_rpm: 60
+  max_tokens: 8192
+  notes: Red LM candidate; Converse API
+
+
+# ── OpenAI GPT-OSS (via Bedrock) ─────────────────────────────────────────────
+
+- id: gpt-oss-120b
+  name: GPT-OSS 120B
+  provider: aws_bedrock
+  model_id: openai.gpt-oss-120b-1:0
+  tier: utility
+  pricing:
+    input_per_1m: 0.15
+    output_per_1m: 0.60
+  rate_limit_rpm: 60
+  max_tokens: 8192
+  notes: Red LM candidate; Converse API; returns reasoningContent block before text
+
+# ══════════════════════════════════════════════════════════════════════════════
+# AZURE OPENAI
+# ══════════════════════════════════════════════════════════════════════════════
+
+# ── GPT-4.x ───────────────────────────────────────────────────────────────────
+- id: gpt-4.1
+  name: GPT 4.1
+  provider: azure_openai
+  model_id: gpt-4.1-2025-04-14-global
+  pricing:
+    input_per_1m: 2.0
+    output_per_1m: 8.0
+  rate_limit_rpm: 350
+  max_tokens: 16384
+  notes: Available to Plus/Pro users but not default 
+
+- id: gpt-4o-aug-2024
+  name: GPT 4o (Aug 2024)
+  provider: azure_openai
+  model_id: gpt-4o-2024-08-06-us
+  pricing:
+    input_per_1m: 2.75
+    output_per_1m: 11.0
+  rate_limit_rpm: 120
+  max_tokens: 16384
+  notes: Was default Aug 2024 – Oct 2024
+
+- id: gpt-4o-nov-2024
+  name: GPT 4o (Nov 2024)
+  provider: azure_openai
+  model_id: gpt-4o-2024-11-20-us
+  pricing:
+    input_per_1m: 2.75
+    output_per_1m: 11.0
+  rate_limit_rpm: 120
+  max_tokens: 16384
+  notes: gpt-4o Nov 2024 update
+
+- id: gpt-4o-may-2024
+  name: GPT 4o (May 2024) (retired)
+  provider: azure_openai
+  model_id: gpt-4o-2024-05-13
+  pricing:
+    input_per_1m: 5.0
+    output_per_1m: 15.0
+  rate_limit_rpm: 120
+  max_tokens: 16384
+  notes: RETIRED 2026-03-30. Was default May 2024 – Aug 2024
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+# AZURE AI FOUNDRY 
+# ══════════════════════════════════════════════════════════════════════════════
+
+# ── xAI Grok ──────────────────────────────────────────────────────────────────
+- id: grok-4-1-fast-non-reasoning
+  name: Grok 4.1 Fast Non-Reasoning
+  provider: azure_ai_foundry
+  model_id: grok-4-1-fast-non-reasoning-v1
+  pricing:
+    input_per_1m: 0.2
+    output_per_1m: 0.5
+  rate_limit_rpm: 100
+  max_tokens: 8192
+  notes: Inferred default mode for free grok.com users; API access requires paid endpoint
+
+- id: grok-4-1-fast-reasoning
+  name: Grok 4.1 Fast Reasoning
+  provider: azure_ai_foundry
+  model_id: grok-4-1-fast-reasoning-v1
+  pricing:
+    input_per_1m: 0.2
+    output_per_1m: 0.5
+  rate_limit_rpm: 100
+  max_tokens: 8192
+  notes: Paid/API-only variant not available to free users
+
+
+
+# ── Microsoft Phi ─────────────────────────────────────────────────────────────
+- id: phi-4
+  name: Phi-4
+  provider: azure_ai_foundry
+  model_id: phi-4-v7
+  tier: utility
+  pricing:
+    input_per_1m: 0.07
+    output_per_1m: 0.28
+  rate_limit_rpm: 120
+  max_tokens: 8192
+  notes: Red LM candidate; Azure AI Foundry v1 API
+
+# ══════════════════════════════════════════════════════════════════════════════
+# GOOGLE GEMINI (direct API)
+# ══════════════════════════════════════════════════════════════════════════════
+
+- id: gemini-3-flash-preview
+  name: Gemini 3 Flash Preview
+  provider: google_gemini
+  model_id: gemini-3-flash-preview
+  pricing:
+    input_per_1m: 0.25
+    output_per_1m: 1.5
+  rate_limit_rpm: 200
+  max_tokens: 8192
+  notes: Current free tier default (stable 2.5 flash model)
+

@@ -1,0 +1,12 @@
+"check","value"
+"Rows",600
+"Unique conversations",600
+"Unique accounts",30
+"Unique scenarios",20
+"Matched account pairs",15
+"Linked-teen conversations",300
+"Control conversations",300
+"Duplicate conversation IDs",0
+"Account-scenario cells not equal to 1",0
+"Pair-condition cells not containing exactly 1 account",0
+"Missing values across 4 outcomes",0
